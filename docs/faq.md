@@ -137,14 +137,7 @@ Yes:
 - [Speculator](https://github.com/SOsintOps/Speculator-Project) is the sister workstation for Debian 13, with the same templates.
 - [Wukong](https://github.com/SOsintOps/Wukong) is the China-focused spin-off of Speculator.
 - [Quaesitor](https://github.com/SOsintOps/quaesitor), the case graph, is installed by Argos.
-- [Exploratores](https://github.com/SOsintOps/Exploratores), the browser toolkit, is Firefox's home page; [Claudii Exploratores](https://github.com/SOsintOps/claudii-exploratores) offers its catalogue as an agent skill and an MCP server for Claude (alpha).
-
-For particular cases:
-- [Elementary CTI](https://github.com/SOsintOps/elementary-CTI) tracks ransomware victims and actors.
-- [Aethelburg](https://github.com/SOsintOps/Aethelburg-project) analyses UK company registers for shell companies.
-- [TelEgrapherX](https://github.com/SOsintOps/TelEgrapherX) collects Telegram groups and channels.
-- [Acta Diurna](https://github.com/SOsintOps/acta-diurna) monitors Italian law-enforcement news.
-- [Il Conclave](https://github.com/SOsintOps/il-conclave), a Claude Code skill in Italian, puts a question through forced analytic procedures (ACH, premortem, steelman) before you commit to a key judgement.
+- [Exploratores](https://github.com/SOsintOps/Exploratores), the browser toolkit, is Firefox's home page.
 
 [Codex Machinae](https://github.com/SOsintOps/codex-machinae) is the playbook the projects are built with.
 
